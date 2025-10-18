@@ -1,0 +1,128 @@
+[
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "IPPDF+kyYdsm7Qjnu+9QyTGsZA==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "2ihObj0tR1mbZfYA0xtOTCKMug==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "Yx5FGaH7+dAvwWFwxAkoVQycnZWh",
+        "plaintext": "yoooo"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "ii3dJo7xHMBz8pLGVs6qBtcemQ==",
+        "plaintext": "hii"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "+16DGbFwlZYgxXMorLUmT/c=",
+        "plaintext": "+"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "XbHN4l1WS0wA63bt9HRujsVEKw==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "mnwssrqt3NAUUsA+ESliRt78aQ==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "Z1JMU8quWc1oDdzQxejR6O/YSw==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "5PMTnXZ1ZTIIAO8b6KP69AZZKw==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "CPmB/pNMI4FIQSjCIKXXopmU855jC4ZX9W33",
+        "plaintext": "hi ma alice"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "HgisqdF5JTTlPbiozBCl9zU9gVVd1YAcvjlH",
+        "plaintext": "k cha alice"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "RSs3o029+qi/X8U395om3LG7+BfiIaJGPNC2adRc",
+        "plaintext": "hi how are you"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "j7OgXJJqxBYRkL+IWjPIM38nsdrTXQpE6Q==",
+        "plaintext": "i am fine"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "DZw8tuB5WKDWLTTJQ64aKlLZZArYfWUpjys=",
+        "plaintext": "howare you"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "SPzC+6O5S6gvw3ujufvjXj8RqrI9PA==",
+        "plaintext": "hi bob"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "YlSqn2p756zaA47npAWVIzwtor4MS1SEsA==",
+        "plaintext": "hii ahaha"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "zklV8g0sqGYyKjYerv1hDFuARe96Ah9kX0zzjkTAm2pP6myVM65aDviwYQ==",
+        "plaintext": "k xa kta tero khabar mujiii"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "Z4W7oH29THLVxIjoAuBOt7Q8+0leErhpdz69MJI=",
+        "plaintext": "thik xa randi"
+    },
+    {
+        "direction": "received",
+        "user": "bob",
+        "ciphertext": "rT67VgYoZUx2ChAIz1f0TKGm0KaavUZYuFeDFBMLvv1CGcNAZsabdi6pClQ=",
+        "plaintext": "Hello guy what are you doing"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "f5YUCVP7R+T7tZIODRE2CLqys5GSDBCRpobEZG54t+ArQ9WI",
+        "plaintext": "i was playing soccer"
+    },
+    {
+        "direction": "sent",
+        "user": "bob",
+        "ciphertext": "fEYoOltdIxEYzjmQ+7+ejCgM9oC7GtVK",
+        "plaintext": "hiii how"
+    }
+]

@@ -1,0 +1,104 @@
+[
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "2ihObj0tR1mbZfYA0xtOTCKMug==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "Yx5FGaH7+dAvwWFwxAkoVQycnZWh",
+        "plaintext": "yoooo"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "ii3dJo7xHMBz8pLGVs6qBtcemQ==",
+        "plaintext": "hii"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "+16DGbFwlZYgxXMorLUmT/c=",
+        "plaintext": "+"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "Z1JMU8quWc1oDdzQxejR6O/YSw==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "5PMTnXZ1ZTIIAO8b6KP69AZZKw==",
+        "plaintext": "yoo"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "CPmB/pNMI4FIQSjCIKXXopmU855jC4ZX9W33",
+        "plaintext": "hi ma alice"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "HgisqdF5JTTlPbiozBCl9zU9gVVd1YAcvjlH",
+        "plaintext": "k cha alice"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "RSs3o029+qi/X8U395om3LG7+BfiIaJGPNC2adRc",
+        "plaintext": "hi how are you"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "j7OgXJJqxBYRkL+IWjPIM38nsdrTXQpE6Q==",
+        "plaintext": "i am fine"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "DZw8tuB5WKDWLTTJQ64aKlLZZArYfWUpjys=",
+        "plaintext": "howare you"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "YlSqn2p756zaA47npAWVIzwtor4MS1SEsA==",
+        "plaintext": "hii ahaha"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "zklV8g0sqGYyKjYerv1hDFuARe96Ah9kX0zzjkTAm2pP6myVM65aDviwYQ==",
+        "plaintext": "k xa kta tero khabar mujiii"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "Z4W7oH29THLVxIjoAuBOt7Q8+0leErhpdz69MJI=",
+        "plaintext": "thik xa randi"
+    },
+    {
+        "direction": "sent",
+        "user": "alice",
+        "ciphertext": "rT67VgYoZUx2ChAIz1f0TKGm0KaavUZYuFeDFBMLvv1CGcNAZsabdi6pClQ=",
+        "plaintext": "Hello guy what are you doing"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "f5YUCVP7R+T7tZIODRE2CLqys5GSDBCRpobEZG54t+ArQ9WI",
+        "plaintext": "i was playing soccer"
+    },
+    {
+        "direction": "received",
+        "user": "alice",
+        "ciphertext": "fEYoOltdIxEYzjmQ+7+ejCgM9oC7GtVK",
+        "plaintext": "hiii how"
+    }
+]
